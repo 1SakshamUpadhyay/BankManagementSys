@@ -1,0 +1,22 @@
+create database banking_system;
+use banking_system;
+
+create table accounts(
+	account_number bigint primary key,
+    full_name varchar(50) not null,
+    email varchar(100) not null unique,
+    balance decimal(10,2) not null,
+    security_pin char(4) not null
+);
+
+create table user(
+	full_name varchar(50) not null,
+    email varchar(100) primary key,
+    password varchar(50) not null
+);
+
+desc accounts;
+desc user;
+
+select* from accounts;
+select* from user;

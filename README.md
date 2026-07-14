@@ -24,3 +24,19 @@ The system offers the following features:
 - Database Management Tool: MySQL Workbench
 - Connectivity: JDBC (Java Database Connectivity)
 - Connector: MySQL Connector/J
+
+## Output
+
+<img src="https://github.com/user-attachments/assets/5f352ce5-0d95-4d26-8c67-01899bdf8444" width="450" alt="Login and Open Account">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/7cdebb9f-0e65-4834-8262-785c0b264f42" width="450" alt="Account Created">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/9d34979a-cab0-4fd1-81c6-b6c11d675e2d" width="450" alt="Money Transfer">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/950ec260-02dc-47c4-b4b3-c731fcb0a429" width="450" alt="Updated Database">
